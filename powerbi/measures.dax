@@ -1,0 +1,156 @@
+// DAX measures for the "Do critics matter for video game movies?" Power BI report.
+// All measures live in the _measure table. Tables: films (fact), franchises,
+// cinema_score_scale, era_reception (dimensions).
+//
+// This file is also a runnable test: paste it into Power BI's DAX query view and
+// click Run. The EVALUATE block at the end returns every measure, unfiltered.
+// Expected: 174 · 73 · 30 · 21% · 17.5 · 55 · 37.5 · 82 · 2.44 · 61 · 49% · 51 · 65% · 14% · 51%
+
+DEFINE
+
+    // ---------- Counts and critical reception ----------------------------------
+
+    MEASURE '_measure'[Films Released] =
+        CALCULATE ( COUNTROWS ( films ), films[status] = "Released" )
+
+    MEASURE '_measure'[Films with RT] =
+        CALCULATE ( COUNT ( films[rotten_tomatoes] ), films[status] = "Released" )
+
+    MEASURE '_measure'[Median RT] =
+        CALCULATE ( MEDIAN ( films[rotten_tomatoes] ), films[status] = "Released" )
+
+    // + 0 turns an empty count into a real zero, so "no fresh films" shows 0%;
+    // DIVIDE still returns blank when there are no reviewed films at all.
+    MEASURE '_measure'[Share Fresh] =
+        DIVIDE (
+            CALCULATE ( COUNTROWS ( films ), films[status] = "Released", films[rotten_tomatoes] >= 60 ) + 0,
+            [Films with RT]
+        )
+
+    MEASURE '_measure'[Median RT Before 2010] =
+        CALCULATE ( [Median RT], films[era] = "Before 2010" )
+
+    MEASURE '_measure'[Median RT 2019 Onwards] =
+        CALCULATE ( [Median RT], films[era] = "2019 onwards" )
+
+    // Only subtract when both eras have data; otherwise blank (a blank counts as 0
+    // in arithmetic, which would invent a change).
+    MEASURE '_measure'[RT Change Since Pre-2010] =
+        IF (
+            NOT ISBLANK ( [Median RT 2019 Onwards] ) && NOT ISBLANK ( [Median RT Before 2010] ),
+            [Median RT 2019 Onwards] - [Median RT Before 2010]
+        )
+
+    // ---------- Box office and return on budget --------------------------------
+    // in_box_office_analysis = released, with a worldwide gross in US dollars
+    // (the 14 Japan-only Pokémon grosses are excluded).
+
+    MEASURE '_measure'[Films with Box Office] =
+        CALCULATE ( COUNTROWS ( films ), films[in_box_office_analysis] = TRUE () )
+
+    MEASURE '_measure'[Median Box Office to Budget] =
+        CALCULATE ( MEDIAN ( films[box_office_to_budget] ), films[in_box_office_analysis] = TRUE () )
+
+    MEASURE '_measure'[Films with Budget] =
+        CALCULATE (
+            COUNTROWS ( films ),
+            films[in_box_office_analysis] = TRUE (),
+            NOT ISBLANK ( films[box_office_to_budget] )
+        )
+
+    MEASURE '_measure'[Share Above 2.5x Budget] =
+        DIVIDE (
+            CALCULATE (
+                COUNTROWS ( films ),
+                films[in_box_office_analysis] = TRUE (),
+                films[box_office_to_budget] >= 2.5
+            ) + 0,
+            [Films with Budget]
+        )
+
+    // ---------- Critics vs audiences (only films with both scores) -------------
+
+    MEASURE '_measure'[Films with RT and CinemaScore] =
+        CALCULATE (
+            COUNTROWS ( films ),
+            films[status] = "Released",
+            NOT ISBLANK ( films[rotten_tomatoes] ),
+            NOT ISBLANK ( films[cinema_score_points] )
+        )
+
+    MEASURE '_measure'[Share Audiences B or Better] =
+        DIVIDE (
+            CALCULATE (
+                COUNTROWS ( films ),
+                films[status] = "Released",
+                NOT ISBLANK ( films[rotten_tomatoes] ),
+                films[cinema_score_points] >= 3
+            ) + 0,
+            [Films with RT and CinemaScore]
+        )
+
+    MEASURE '_measure'[Share Critics Fresh (same films)] =
+        DIVIDE (
+            CALCULATE (
+                COUNTROWS ( films ),
+                films[status] = "Released",
+                NOT ISBLANK ( films[cinema_score_points] ),
+                films[rotten_tomatoes] >= 60
+            ) + 0,
+            [Films with RT and CinemaScore]
+        )
+
+    MEASURE '_measure'[Share Rotten but Audiences Liked] =
+        DIVIDE (
+            CALCULATE (
+                COUNTROWS ( films ),
+                films[status] = "Released",
+                films[rotten_tomatoes] < 60,
+                films[cinema_score_points] >= 3
+            ) + 0,
+            [Films with RT and CinemaScore]
+        )
+
+    // ---------- Text measures for page titles ----------------------------------
+
+    MEASURE '_measure'[Title Reviews] =
+        IF (
+            ISBLANK ( [Median RT Before 2010] ) || ISBLANK ( [Median RT 2019 Onwards] ),
+            "Not enough reviewed films in this selection to compare eras",
+            "Median Rotten Tomatoes score rose from "
+                & FORMAT ( [Median RT Before 2010], "0.0" )
+                & " before 2010 to "
+                & FORMAT ( [Median RT 2019 Onwards], "0" )
+                & " since 2019"
+        )
+
+    MEASURE '_measure'[Title Audiences] =
+        IF (
+            ISBLANK ( [Films with RT and CinemaScore] ),
+            "No films in this selection have both a review score and a CinemaScore",
+            FORMAT ( [Share Audiences B or Better], "0%" )
+                & " of films got a CinemaScore of B or better; only "
+                & FORMAT ( [Share Critics Fresh (same films)], "0%" )
+                & " were Fresh with critics"
+        )
+
+EVALUATE
+    ROW (
+        "Films Released", [Films Released],
+        "Films with RT", [Films with RT],
+        "Median RT", [Median RT],
+        "Share Fresh", [Share Fresh],
+        "Median RT Before 2010", [Median RT Before 2010],
+        "Median RT 2019 Onwards", [Median RT 2019 Onwards],
+        "RT Change Since Pre-2010", [RT Change Since Pre-2010],
+        "Films with Box Office", [Films with Box Office],
+        "Median Box Office to Budget", [Median Box Office to Budget],
+        "Films with Budget", [Films with Budget],
+        "Share Above 2.5x Budget", [Share Above 2.5x Budget],
+        "Films with RT and CinemaScore", [Films with RT and CinemaScore],
+        "Share Audiences B or Better", [Share Audiences B or Better],
+        "Share Critics Fresh (same films)", [Share Critics Fresh (same films)],
+        "Share Rotten but Audiences Liked", [Share Rotten but Audiences Liked],
+        "Title Reviews", [Title Reviews],
+        "Title Audiences", [Title Audiences]
+    )

@@ -1,0 +1,241 @@
+film_id,franchise_id,title,franchise,franchise_film_number,is_follow_up,release_date,release_year,era,era_order,status,language,format,publisher,rotten_tomatoes,metacritic,rt_band,cinema_score,cinema_score_points,box_office_scope,in_box_office_analysis,box_office_usd,box_office_2025usd,budget_mid_usd,budget_mid_2025usd,box_office_to_budget
+1,1,Super Mario Bros.,Mario,2,TRUE,1993-05-28,1993,Before 2010,1,Released,English,Live-action,Nintendo,29,35,Rotten (under 60),B+,3.33,Worldwide,TRUE,38912465,86716259,45000000,100282304,0.86
+2,35,Double Dragon,Double Dragon,1,FALSE,1994-11-04,1994,Before 2010,1,Released,English,Live-action,Technōs Japan,12,40,Rotten (under 60),F,0,Worldwide,TRUE,4152699,9020144,7800000,16942506,0.53
+3,16,Street Fighter,Street Fighter,2,TRUE,1994-12-23,1994,Before 2010,1,Released,English,Live-action,Capcom,11,34,Rotten (under 60),B-,2.67,Worldwide,TRUE,99423521,215959431,35000000,76024064,2.84
+4,12,Mortal Kombat,Mortal Kombat,1,FALSE,1995-08-18,1995,Before 2010,1,Released,English,Live-action,Midway Games,47,60,Rotten (under 60),A-,3.67,Worldwide,TRUE,124741822,263559763,20000000,42256840,6.24
+5,12,Mortal Kombat Annihilation,Mortal Kombat,2,TRUE,1997-11-21,1997,Before 2010,1,Released,English,Live-action,Midway Games,4,11,Rotten (under 60),C+,2.33,Worldwide,TRUE,51376861,103045583,30000000,60170424,1.71
+6,29,Wing Commander,Wing Commander,1,FALSE,1999-03-12,1999,Before 2010,1,Released,English,Live-action,Origin Systems,10,21,Rotten (under 60),D,1,Worldwide,TRUE,11578059,22377353,26000000,50251183,0.45
+7,5,Lara Croft: Tomb Raider,Tomb Raider,1,FALSE,2001-06-15,2001,Before 2010,1,Released,English,Live-action,Eidos,20,33,Rotten (under 60),B,3,Worldwide,TRUE,274703340,499566082,115000000,209135060,2.39
+8,2,Resident Evil,Resident Evil,1,FALSE,2002-03-15,2002,Before 2010,1,Released,English,Live-action,Capcom,36,33,Rotten (under 60),B,3,Worldwide,TRUE,102984862,184343233,33000000,59070106,3.12
+9,5,Lara Croft: Tomb Raider – The Cradle of Life,Tomb Raider,2,TRUE,2003-07-25,2003,Before 2010,1,Released,English,Live-action,Eidos,24,43,Rotten (under 60),B-,2.67,Worldwide,TRUE,156505388,273852030,95000000,166230333,1.65
+10,28,House of the Dead,House of the Dead,1,FALSE,2003-10-10,2003,Before 2010,1,Released,English,Live-action,Sega,3,15,Rotten (under 60),F,0,Worldwide,TRUE,13818181,24178956,12000000,20997516,1.15
+11,2,Resident Evil: Apocalypse,Resident Evil,2,TRUE,2004-09-10,2004,Before 2010,1,Released,English,Live-action,Capcom,18,35,Rotten (under 60),B,3,Worldwide,TRUE,129342769,220442604,45000000,76694795,2.87
+12,32,Alone in the Dark,Alone in the Dark,1,FALSE,2005-01-28,2005,Before 2010,1,Released,English,Live-action,Infogrames,1,9,Rotten (under 60),F,0,Worldwide,TRUE,10442808,17218435,20000000,32976638,0.52
+13,22,Doom,Doom,1,FALSE,2005-10-21,2005,Before 2010,1,Released,English,Live-action,id Software,18,34,Rotten (under 60),B-,2.67,Worldwide,TRUE,55987321,92313681,65000000,107174074,0.86
+14,36,BloodRayne,BloodRayne,1,FALSE,2006-01-06,2006,Before 2010,1,Released,English,Live-action,Majesco Entertainment,4,18,Rotten (under 60),,,Worldwide,TRUE,3650275,5830816,25000000,39934086,0.15
+15,17,Silent Hill,Silent Hill,1,FALSE,2006-04-21,2006,Before 2010,1,Released,English,Live-action,Konami,32,31,Rotten (under 60),C,2,Worldwide,TRUE,97607453,155914575,50000000,79868171,1.95
+16,34,DOA: Dead or Alive,DOA: Dead or Alive,1,FALSE,2006-09-07,2006,Before 2010,1,Released,English,Live-action,Tecmo,33,38,Rotten (under 60),,,Worldwide,TRUE,7516532,12006633,30000000,47920903,0.25
+17,2,Resident Evil: Extinction,Resident Evil,3,TRUE,2007-09-21,2007,Before 2010,1,Released,English,Live-action,Capcom,24,41,Rotten (under 60),B-,2.67,Worldwide,TRUE,148412065,230452742,45000000,69875541,3.3
+18,43,Postal,Postal,1,FALSE,2007-10-18,2007,Before 2010,1,Released,English,Live-action,Ripcord Games,9,22,Rotten (under 60),,,Worldwide,TRUE,146741,227858,15000000,23291847,0.01
+19,18,Hitman,Hitman,1,FALSE,2007-11-21,2007,Before 2010,1,Released,English,Live-action,Eidos,16,35,Rotten (under 60),B,3,Worldwide,TRUE,101276318,157260835,24000000,37266955,4.22
+20,30,In the Name of the King: A Dungeon Siege Tale,In the Name of the King: A Dungeon Siege Tale,1,FALSE,2008-01-11,2008,Before 2010,1,Released,English,Live-action,Microsoft Studios,4,15,Rotten (under 60),,,Worldwide,TRUE,13097915,19590924,60000000,89743708,0.22
+21,42,Far Cry,Far Cry,1,FALSE,2008-10-02,2008,Before 2010,1,Released,English,Live-action,Ubisoft,,,No score,,,Worldwide,TRUE,743634,1112275,30000000,44871854,0.02
+22,21,Max Payne,Max Payne,1,FALSE,2008-10-17,2008,Before 2010,1,Released,English,Live-action,Rockstar Games,16,31,Rotten (under 60),C,2,Worldwide,TRUE,85416905,127760496,35000000,52350496,2.44
+23,16,Street Fighter: The Legend of Chun-Li,Street Fighter,3,TRUE,2009-02-27,2009,Before 2010,1,Released,English,Live-action,Capcom,3,17,Rotten (under 60),,,Worldwide,TRUE,12764201,19153137,50000000,75026777,0.26
+24,38,Tekken,Tekken,1,FALSE,2009-11-05,2009,Before 2010,1,Released,English,Live-action,Bandai Namco Games,0,,Rotten (under 60),,,Worldwide,TRUE,1697207,2546719,30000000,45016066,0.06
+25,11,Prince of Persia: The Sands of Time,Prince of Persia: The Sands of Time,1,FALSE,2010-05-28,2010,2010–2018,2,Released,English,Live-action,Ubisoft,37,50,Rotten (under 60),B,3,Worldwide,TRUE,336365676,496601425,175000000,258365391,1.92
+26,2,Resident Evil: Afterlife,Resident Evil,5,TRUE,2010-09-10,2010,2010–2018,2,Released,English,Live-action,Capcom,21,37,Rotten (under 60),B-,2.67,Worldwide,TRUE,300228084,443248836,60000000,88582420,5
+27,2,Resident Evil: Retribution,Resident Evil,6,TRUE,2012-09-14,2012,2010–2018,2,Released,English,Live-action,Capcom,28,39,Rotten (under 60),C+,2.33,Worldwide,TRUE,240004424,336572154,65000000,91153278,3.69
+28,17,Silent Hill: Revelation,Silent Hill,2,TRUE,2012-10-26,2012,2010–2018,2,Released,English,Live-action,Konami,8,16,Rotten (under 60),C,2,Worldwide,TRUE,52302796,73347251,20000000,28047162,2.62
+29,15,Need for Speed,Need for Speed,1,FALSE,2014-03-14,2014,2010–2018,2,Released,English,Live-action,Electronic Arts,23,39,Rotten (under 60),B+,3.33,Worldwide,TRUE,203277636,276482926,66000000,89768228,3.08
+30,18,Hitman: Agent 47,Hitman,2,TRUE,2015-08-21,2015,2010–2018,2,Released,English,Live-action,Square Enix,8,28,Rotten (under 60),B,3,Worldwide,TRUE,82347656,111867564,35000000,47546766,2.35
+31,8,Warcraft,Warcraft,1,FALSE,2016-06-10,2016,2010–2018,2,Released,English,Live-action,Blizzard Entertainment,29,32,Rotten (under 60),B+,3.33,Worldwide,TRUE,439048914,588974318,160000000,214636429,2.74
+32,14,Assassin's Creed,Assassin's Creed,1,FALSE,2016-12-21,2016,2010–2018,2,Released,English,Live-action,Ubisoft,19,36,Rotten (under 60),B+,3.33,Worldwide,TRUE,240558621,322704020,125000000,167684710,1.92
+33,2,Resident Evil: The Final Chapter,Resident Evil,8,TRUE,2017-01-27,2017,2010–2018,2,Released,English,Live-action,Capcom,38,49,Rotten (under 60),B,3,Worldwide,TRUE,312257250,410144134,40000000,52539262,7.81
+34,5,Tomb Raider,Tomb Raider,3,TRUE,2018-03-16,2018,2010–2018,2,Released,English,Live-action,Square Enix,52,48,Rotten (under 60),B,3,Worldwide,TRUE,274650803,352159590,98000000,125656431,2.8
+35,10,Rampage,Rampage,1,FALSE,2018-04-13,2018,2010–2018,2,Released,English,Live-action,Warner Bros. Games,51,45,Rotten (under 60),A-,3.67,Worldwide,TRUE,428028233,548821432,130000000,166687103,3.29
+36,44,Dead Trigger,Dead Trigger,1,FALSE,2019-05-03,2019,2019 onwards,3,Released,English,Live-action,Madfinger Games,,,No score,,,Worldwide,TRUE,151493,190786,,,
+37,3,Pokémon Detective Pikachu,Pokémon,22,TRUE,2019-05-10,2019,2019 onwards,3,Released,English,Live-action,Nintendo | The Pokémon Company,68,53,Fresh (60+),A-,3.67,Worldwide,TRUE,433305346,545692966,150000000,188905920,2.89
+38,4,Sonic the Hedgehog,Sonic the Hedgehog,1,FALSE,2020-02-14,2020,2019 onwards,3,Released,English,Live-action,Sega,64,47,Fresh (60+),A,4,Worldwide,TRUE,319715683,397658818,87500000,108831529,3.65
+39,24,Monster Hunter,Monster Hunter,1,FALSE,2020-12-18,2020,2019 onwards,3,Released,English,Live-action,Capcom,44,47,Rotten (under 60),,,Worldwide,TRUE,42145959,52420676,60000000,74627334,0.7
+40,12,Mortal Kombat,Mortal Kombat,3,TRUE,2021-04-23,2021,2019 onwards,3,Released,English,Live-action,Warner Bros. Games,55,44,Rotten (under 60),B+,3.33,Worldwide,TRUE,83601013,99332038,55000000,65349233,1.52
+41,41,Werewolves Within,Werewolves Within,1,FALSE,2021-06-25,2021,2019 onwards,3,Released,English,Live-action,Ubisoft,86,66,Fresh (60+),,,Worldwide,TRUE,937490,1113896,6500000,7723091,0.14
+42,2,Resident Evil: Welcome to Raccoon City,Resident Evil,10,TRUE,2021-11-24,2021,2019 onwards,3,Released,English,Live-action,Capcom,30,44,Rotten (under 60),C+,2.33,Worldwide,TRUE,41914915,49801956,25000000,29704197,1.68
+43,13,Uncharted,Uncharted,1,FALSE,2022-02-18,2022,2019 onwards,3,Released,English,Live-action,Sony Interactive Entertainment,41,45,Rotten (under 60),B+,3.33,Worldwide,TRUE,401748820,442023719,120000000,132029875,3.35
+44,4,Sonic the Hedgehog 2,Sonic the Hedgehog,2,TRUE,2022-04-08,2022,2019 onwards,3,Released,English,Live-action,Sega,69,47,Fresh (60+),A,4,Worldwide,TRUE,405421518,446064601,100000000,110024895,4.05
+45,9,Five Nights at Freddy's,Five Nights at Freddy's,1,FALSE,2023-10-27,2023,2019 onwards,3,Released,English,Live-action,ScottGames,33,33,Rotten (under 60),A-,3.67,Worldwide,TRUE,297144130,313974892,20000000,21132835,14.86
+46,27,Borderlands,Borderlands,1,FALSE,2024-08-09,2024,2019 onwards,3,Released,English,Live-action,2K Games,10,26,Rotten (under 60),D+,1.33,Worldwide,TRUE,32978510,33847262,115000000,118029442,0.29
+47,4,Sonic the Hedgehog 3,Sonic the Hedgehog,3,TRUE,2024-12-20,2024,2019 onwards,3,Released,English,Live-action,Sega,86,56,Fresh (60+),A,4,Worldwide,TRUE,489639902,502538473,122000000,125213843,4.01
+48,6,A Minecraft Movie,Minecraft,1,FALSE,2025-04-04,2025,2019 onwards,3,Released,English,Live-action,Mojang Studios,47,45,Rotten (under 60),B+,3.33,Worldwide,TRUE,957802316,957802316,150000000,150000000,6.39
+49,25,Until Dawn,Until Dawn,1,FALSE,2025-04-25,2025,2019 onwards,3,Released,English,Live-action,Sony Interactive Entertainment,51,49,Rotten (under 60),C+,2.33,Worldwide,TRUE,50174192,50174192,15000000,15000000,3.34
+50,9,Five Nights at Freddy's 2,Five Nights at Freddy's,2,TRUE,2025-12-05,2025,2019 onwards,3,Released,English,Live-action,ScottGames,16,26,Rotten (under 60),B,3,Worldwide,TRUE,236367939,236367939,36000000,36000000,6.57
+51,17,Return to Silent Hill,Silent Hill,3,TRUE,2026-01-23,2026,2019 onwards,3,Released,English,Live-action,Konami,18,33,Rotten (under 60),,,Worldwide,TRUE,41586056,40280005,23000000,22277662,1.81
+52,26,Iron Lung,Iron Lung,1,FALSE,2026-01-30,2026,2019 onwards,3,Released,English,Live-action,David Szymanski,61,53,Fresh (60+),B+,3.33,Worldwide,TRUE,50030256,48459006,3000000,2905782,16.68
+53,12,Mortal Kombat II,Mortal Kombat,4,TRUE,2026-05-08,2026,2019 onwards,3,Released,English,Live-action,Warner Bros. Games,65,47,Fresh (60+),B,3,,FALSE,,,80000000,77487521,
+54,2,Resident Evil,Resident Evil,12,TRUE,2026-09-18,2026,2019 onwards,3,Released,English,Live-action,Capcom,,,No score,,,,FALSE,,,,,
+55,16,Street Fighter,Street Fighter,4,TRUE,2026-10-16,2026,2019 onwards,3,Released,English,Live-action,Capcom,,,No score,,,,FALSE,,,,,
+56,4,Sonic the Hedgehog 4,Sonic the Hedgehog,4,TRUE,2027-03-19,2027,2019 onwards,3,Upcoming,English,Live-action,Sega,,,No score,,,,FALSE,,,,,
+57,119,The Legend of Zelda,The Legend of Zelda,1,FALSE,2027-04-30,2027,2019 onwards,3,Upcoming,English,Live-action,Nintendo,,,No score,,,,FALSE,,,,,
+58,6,A Minecraft Sequel,Minecraft,2,TRUE,2027-07-23,2027,2019 onwards,3,Upcoming,English,Live-action,Mojang Studios,,,No score,,,,FALSE,,,,,
+59,85,Helldivers,Helldivers,1,FALSE,2027-11-10,2027,2019 onwards,3,Upcoming,English,Live-action,Sony Interactive Entertainment,,,No score,,,,FALSE,,,,,
+60,72,Elden Ring,Elden Ring,1,FALSE,2028-03-03,2028,2019 onwards,3,Upcoming,English,Live-action,Bandai Namco Entertainment,,,No score,,,,FALSE,,,,,
+61,55,Call of Duty,Call of Duty,1,FALSE,2028-06-30,2028,2019 onwards,3,Upcoming,English,Live-action,Activision,,,No score,,,,FALSE,,,,,
+62,4,Untitled Sonic spin-off film,Sonic the Hedgehog,5,TRUE,2028-12-22,2028,2019 onwards,3,Upcoming,English,Live-action,Sega,,,No score,,,,FALSE,,,,,
+63,139,Watch Dogs,Watch Dogs,,,,,,,Announced (no date),English,Live-action,Ubisoft,,,No score,,,,FALSE,,,,,
+64,45,99 Nights in the Forest,99 Nights in the Forest,,,,,,,Announced (no date),English,Live-action,Roblox,,,No score,,,,FALSE,,,,,
+65,51,Battlefield,Battlefield,,,,,,,Announced (no date),English,Live-action,Electronic Arts,,,No score,,,,FALSE,,,,,
+66,53,Bendy and the Ink Machine,Bendy and the Ink Machine,,,,,,,Announced (no date),English,Live-action,Joey Drew Studios,,,No score,,,,FALSE,,,,,
+67,56,Chained Together,Chained Together,,,,,,,Announced (no date),English,Live-action,Anegar Games,,,No score,,,,FALSE,,,,,
+68,57,Clair Obscur: Expedition 33,Clair Obscur: Expedition 33,,,,,,,Announced (no date),English,Live-action,Kepler Interactive,,,No score,,,,FALSE,,,,,
+69,59,Comix Zone,Comix Zone,,,,,,,Announced (no date),English,Live-action,Sega,,,No score,,,,FALSE,,,,,
+70,123,Untitled Crossfire film,Untitled Crossfire film,,,,,,,Announced (no date),English,Live-action,Smilegate,,,No score,,,,FALSE,,,,,
+71,61,Dark Deception,Dark Deception,,,,,,,Announced (no date),English,Live-action,Glowstick Entertainment,,,No score,,,,FALSE,,,,,
+72,62,Days Gone,Days Gone,,,,,,,Announced (no date),English,Live-action,Sony Interactive Entertainment,,,No score,,,,FALSE,,,,,
+73,63,Death Stranding,Death Stranding,1,FALSE,2027-01-01,2027,2019 onwards,3,Upcoming,English,Live-action,Sony Interactive Entertainment,,,No score,,,,FALSE,,,,,
+74,124,Untitled Dead by Daylight film,Untitled Dead by Daylight film,,,,,,,Announced (no date),English,Live-action,Behavior Interactive,,,No score,,,,FALSE,,,,,
+75,3,Untitled Detective Pikachu sequel,Pokémon,,,,,,,Announced (no date),English,Live-action,Nintendo | The Pokémon Company,,,No score,,,,FALSE,,,,,
+76,69,Dredge,Dredge,,,,,,,Announced (no date),English,Live-action,Team 17,,,No score,,,,FALSE,,,,,
+77,125,Untitled Duke Nukem film,Untitled Duke Nukem film,,,,,,,Announced (no date),English,Live-action,Apogee Software/3D Realms,,,No score,,,,FALSE,,,,,
+78,71,"El Paso, Elsewhere","El Paso, Elsewhere",,,,,,,Announced (no date),English,Live-action,Strange Scaffold,,,No score,,,,FALSE,,,,,
+79,73,Eternal Champions,Eternal Champions,,,,,,,Announced (no date),English,Live-action,Sega,,,No score,,,,FALSE,,,,,
+80,75,F.E.A.R.,F.E.A.R.,,,,,,,Announced (no date),English,Live-action,Vivendi Universal Games,,,No score,,,,FALSE,,,,,
+81,77,Finding Frankie,Finding Frankie,,,,,,,Announced (no date),English,Live-action,Perp Games,,,No score,,,,FALSE,,,,,
+82,126,Untitled Firewatch film,Untitled Firewatch film,,,,,,,Announced (no date),English,Live-action,Panic Inc.,,,No score,,,,FALSE,,,,,
+83,9,Five Nights at Freddy's 3,Five Nights at Freddy's,,,,,,,Announced (no date),English,Live-action,ScottGames,,,No score,,,,FALSE,,,,,
+84,81,Ghost of Tsushima,Ghost of Tsushima,,,,,,,Announced (no date),English,Live-action,Sony Interactive Entertainment,,,No score,,,,FALSE,,,,,
+85,82,Gravity Rush,Gravity Rush,,,,,,,Announced (no date),English,Live-action,Sony Interactive Entertainment,,,No score,,,,FALSE,,,,,
+86,86,Hello Neighbor: The Movie,Hello Neighbor: The Movie,,,,,,,Announced (no date),English,Live-action,tinyBuild,,,No score,,,,FALSE,,,,,
+87,88,Home Safety Hotline,Home Safety Hotline,,,,,,,Announced (no date),English,Live-action,Night Signal Entertainment,,,No score,,,,FALSE,,,,,
+88,89,Horizon Zero Dawn,Horizon Zero Dawn,1,FALSE,2027-01-01,2027,2019 onwards,3,Upcoming,English,Live-action,Sony Interactive Entertainment,,,No score,,,,FALSE,,,,,
+89,28,The House of the Dead,House of the Dead,,,,,,,Announced (no date),English,Live-action,Sega,,,No score,,,,FALSE,,,,,
+90,91,Jak and Daxter,Jak and Daxter,,,,,,,Announced (no date),English,Live-action,Sony Interactive Entertainment,,,No score,,,,FALSE,,,,,
+91,92,Just Cause,Just Cause,,,,,,,Announced (no date),English,Live-action,Square Enix,,,No score,,,,FALSE,,,,,
+92,127,Untitled Just Dance film,Untitled Just Dance film,,,,,,,Announced (no date),English,Live-action,Ubisoft,,,No score,,,,FALSE,,,,,
+93,120,The Medium,The Medium,,,,,,,Announced (no date),English,Live-action,Bloober Team,,,No score,,,,FALSE,,,,,
+94,128,Untitled Metal Gear film,Untitled Metal Gear film,,,,,,,Announced (no date),English,Live-action,Konami,,,No score,,,,FALSE,,,,,
+95,99,Outlast,Outlast,,,,,,,Announced (no date),English,Live-action,Red Barrels,,,No score,,,,FALSE,,,,,
+96,98,Out Run,Out Run,,,,,,,Announced (no date),English,Live-action,Sega,,,No score,,,,FALSE,,,,,
+97,130,Untitled Pac-Man film,Untitled Pac-Man film,,,,,,,Announced (no date),English,Live-action,Bandai Namco Entertainment,,,No score,,,,FALSE,,,,,
+98,101,Poppy Playtime,Poppy Playtime,,,,,,,Announced (no date),English,Live-action,Mob Entertainment,,,No score,,,,FALSE,,,,,
+99,131,Untitled Portal film,Untitled Portal film,,,,,,,Announced (no date),English,Live-action,Valve Corporation,,,No score,,,,FALSE,,,,,
+100,132,Untitled Rabbids film,Untitled Rabbids film,,,,,,,Announced (no date),English,Live-action,Ubisoft,,,No score,,,,FALSE,,,,,
+101,104,Riders Republic,Riders Republic,,,,,,,Announced (no date),English,Live-action,Ubisoft,,,No score,,,,FALSE,,,,,
+102,106,Ruiner,Ruiner,,,,,,,Announced (no date),English,Live-action,Reikon Games,,,No score,,,,FALSE,,,,,
+103,133,Untitled Saints Row film,Untitled Saints Row film,,,,,,,Announced (no date),English,Live-action,Deep Silver,,,No score,,,,FALSE,,,,,
+104,111,Shinobi,Shinobi,,,,,,,Announced (no date),English,Live-action,Sega,,,No score,,,,FALSE,,,,,
+105,112,Sleeping Dogs,Sleeping Dogs,,,,,,,Announced (no date),English,Live-action,Square Enix,,,No score,,,,FALSE,,,,,
+106,113,Slime Rancher,Slime Rancher,,,,,,,Announced (no date),English,Live-action,Monomi Park,,,No score,,,,FALSE,,,,,
+107,114,Space Channel 5,Space Channel 5,,,,,,,Announced (no date),English,Live-action,Sega,,,No score,,,,FALSE,,,,,
+108,134,Untitled Space Invaders film,Untitled Space Invaders film,,,,,,,Announced (no date),English,Live-action,Taito,,,No score,,,,FALSE,,,,,
+109,135,Untitled Streets of Rage film,Untitled Streets of Rage film,,,,,,,Announced (no date),English,Live-action,Sega,,,No score,,,,FALSE,,,,,
+110,136,Untitled Talking Tom film,Untitled Talking Tom film,,,,,,,Announced (no date),English,Live-action,Outfit7,,,No score,,,,FALSE,,,,,
+111,137,Untitled Tom Clancy's Ghost Recon film,Untitled Tom Clancy's Ghost Recon film,,,,,,,Announced (no date),English,Live-action,Ubisoft,,,No score,,,,FALSE,,,,,
+112,13,Untitled Uncharted sequel,Uncharted,,,,,,,Announced (no date),English,Live-action,Sony Interactive Entertainment,,,No score,,,,FALSE,,,,,
+113,138,Vampire Survivors,Vampire Survivors,,,,,,,Announced (no date),English,Live-action,Poncle,,,No score,,,,FALSE,,,,,
+114,20,Final Fantasy: The Spirits Within,Final Fantasy,1,FALSE,2001-07-11,2001,Before 2010,1,Released,English,Animated,Square,44,49,Rotten (under 60),C+,2.33,Worldwide,TRUE,85131830,154817829,137000000,249143506,0.62
+115,2,Resident Evil: Degeneration,Resident Evil,4,TRUE,2008-10-17,2008,Before 2010,1,Released,English,Animated,Capcom,67,,Fresh (60+),,,Worldwide,TRUE,403117,602954,,,
+116,2,Resident Evil: Damnation,Resident Evil,7,TRUE,2012-10-27,2012,2010–2018,2,Released,English,Animated,Capcom,100,,Fresh (60+),,,Worldwide,TRUE,2325035,3260532,,,
+117,37,Moshi Monsters: The Movie,Moshi Monsters: The Movie,1,FALSE,2013-12-20,2013,2010–2018,2,Released,English,Animated,Mind Candy,60,,Fresh (60+),,,Worldwide,TRUE,2883694,3985545,3597660,4972315,0.8
+118,84,Heavenly Sword,Heavenly Sword,1,FALSE,2014-09-02,2014,2010–2018,2,Released,English,Animated,Sony Computer Entertainment,,,No score,,,,FALSE,,,1800000,2448224,
+119,31,Ratchet & Clank,Ratchet & Clank,1,FALSE,2016-04-29,2016,2010–2018,2,Released,English,Animated,Sony Interactive Entertainment,21,29,Rotten (under 60),B,3,Worldwide,TRUE,13385737,17956667,20000000,26829554,0.67
+120,7,The Angry Birds Movie,Angry Birds,1,FALSE,2016-05-20,2016,2010–2018,2,Released,English,Animated,Rovio Entertainment,43,43,Rotten (under 60),B+,3.33,Worldwide,TRUE,352333929,472648101,73000000,97927871,4.83
+121,2,Resident Evil: Vendetta,Resident Evil,9,TRUE,2017-05-27,2017,2010–2018,2,Released,English,Animated,Capcom,43,,Rotten (under 60),,,Worldwide,TRUE,256320,336672,,,
+122,7,The Angry Birds Movie 2,Angry Birds,2,TRUE,2019-08-14,2019,2019 onwards,3,Released,English,Animated,Rovio Entertainment,72,60,Fresh (60+),B+,3.33,Worldwide,TRUE,147792047,186125284,65000000,81859232,2.27
+123,1,The Super Mario Bros. Movie,Mario,3,TRUE,2023-04-05,2023,2019 onwards,3,Released,English,Animated,Nintendo,59,46,Rotten (under 60),A,4,Worldwide,TRUE,1360783214,1437860347,100000000,105664174,13.61
+124,40,Scarygirl,Scarygirl,1,FALSE,2023-06-17,2023,2019 onwards,3,Released,English,Animated,Square Enix,,,No score,,,Worldwide,TRUE,1194805,1262481,,,
+125,2,Resident Evil: Death Island,Resident Evil,11,TRUE,2023-07-07,2023,2019 onwards,3,Released,English,Animated,Capcom,67,,Fresh (60+),,,Worldwide,TRUE,61511,64995,,,
+126,1,The Super Mario Galaxy Movie,Mario,4,TRUE,2026-04-01,2026,2019 onwards,3,Released,English,Animated,Nintendo,43,36,Rotten (under 60),A-,3.67,Worldwide,TRUE,831694730,805574536,110000000,106545341,7.56
+127,7,The Angry Birds Movie 3,Angry Birds,3,TRUE,2026-12-23,2026,2019 onwards,3,Upcoming,English,Animated,Rovio Entertainment | Sega,,,No score,,,,FALSE,,,,,
+128,54,Bloodborne,Bloodborne,,,,,,,Announced (no date),English,Animated,Sony Interactive Entertainment,,,No score,,,,FALSE,,,,,
+129,63,Death Stranding: Mosquito (working title),Death Stranding,,,,,,,Announced (no date),English,Animated,Sony Interactive Entertainment,,,No score,,,,FALSE,,,,,
+130,83,Grow a Garden,Grow a Garden,,,,,,,Announced (no date),English,Animated,Roblox,,,No score,,,,FALSE,,,,,
+131,115,Steal a Brainrot,Steal a Brainrot,,,,,,,Announced (no date),English,Animated,Roblox,,,No score,,,,FALSE,,,,,
+132,116,Stray,Stray,,,,,,,Announced (no date),English,Animated,Annapurna Interactive,,,No score,,,,FALSE,,,,,
+133,121,To the Moon,To the Moon,,,,,,,Announced (no date),English,Animated,Freebird Games,,,No score,,,,FALSE,,,,,
+134,95,Mirai Ninja,Mirai Ninja,1,FALSE,1988-12-02,1988,Before 2010,1,Released,Japanese,Live-action,Namco,,,No score,,,,FALSE,,,,,
+135,122,Tokimeki Memorial,Tokimeki Memorial,1,FALSE,1997-08-09,1997,Before 2010,1,Released,Japanese,Live-action,Konami,,,No score,,,,FALSE,,,,,
+136,78,Forbidden Siren,Forbidden Siren,1,FALSE,2006-02-11,2006,Before 2010,1,Released,Japanese,Live-action,Sony Computer Entertainment,,,No score,,,,FALSE,,,,,
+137,94,Like a Dragon,Like a Dragon,1,FALSE,2007-03-03,2007,Before 2010,1,Released,Japanese,Live-action,Sega,,,No score,,,,FALSE,,,,,
+138,97,OneChanbara,OneChanbara,1,FALSE,2008-04-26,2008,Before 2010,1,Released,Japanese,Live-action,D3 Publisher,,,No score,,,,FALSE,,,,,
+139,87,Higurashi no Naku Koro ni,Higurashi,1,FALSE,2008-05-10,2008,Before 2010,1,Released,Japanese,Live-action,07th Expansion,,,No score,,,,FALSE,,,,,
+140,87,Higurashi no Naku Koro ni Chikai,Higurashi,2,TRUE,2009-04-18,2009,Before 2010,1,Released,Japanese,Live-action,07th Expansion,,,No score,,,,FALSE,,,,,
+141,46,Ace Attorney,Ace Attorney,1,FALSE,2012-02-11,2012,2010–2018,2,Released,Japanese,Live-action,Capcom,,,No score,,,,FALSE,,,,,
+142,50,Ao Oni,Ao Oni,1,FALSE,2014-07-05,2014,2010–2018,2,Released,Japanese,Live-action,noprops,,,No score,,,,FALSE,,,,,
+143,80,Gekijōban Zero (Fatal Frame/Project Zero),Gekijōban Zero (Fatal Frame/Project Zero),1,FALSE,2014-09-26,2014,2010–2018,2,Released,Japanese,Live-action,Koei Tecmo,,,No score,,,,FALSE,,,,,
+144,50,Ao Oni ver2.0,Ao Oni,2,TRUE,2015-07-04,2015,2010–2018,2,Released,Japanese,Live-action,noprops,,,No score,,,,FALSE,,,,,
+145,60,Corpse Party,Corpse Party,1,FALSE,2015-08-01,2015,2010–2018,2,Released,Japanese,Live-action,Kenix Soft,,,No score,,,,FALSE,,,,,
+146,60,Corpse Party Book of Shadows,Corpse Party,2,TRUE,2016-07-30,2016,2010–2018,2,Released,Japanese,Live-action,Kenix Soft,,,No score,,,,FALSE,,,,,
+147,90,House of Neko Atsume,House of Neko Atsume,1,FALSE,2017-04-08,2017,2010–2018,2,Released,Japanese,Live-action,Hit-Point Co.,,,No score,,,,FALSE,,,,,
+148,74,Exit 8,Exit 8,1,FALSE,2025-08-29,2025,2019 onwards,3,Released,Japanese,Live-action,Kotake Create,,,No score,,,,FALSE,,,,,
+149,16,Street Fighter II: The Animated Movie,Street Fighter,1,FALSE,1994-08-06,1994,Before 2010,1,Released,Japanese,Animated,Capcom,80,,Fresh (60+),,,Worldwide,TRUE,16000000,34753858,6000000,13032697,2.67
+150,3,Pokémon: The First Movie,Pokémon,1,FALSE,1998-07-18,1998,Before 2010,1,Released,Japanese,Animated,Nintendo | The Pokémon Company,17,35,Rotten (under 60),A-,3.67,Worldwide,TRUE,172744662,341192380,5000000,9875627,34.55
+151,3,Pokémon: The Movie 2000,Pokémon,2,TRUE,1999-07-17,1999,Before 2010,1,Released,Japanese,Animated,Nintendo | The Pokémon Company,19,28,Rotten (under 60),A-,3.67,Worldwide,TRUE,133949270,258888821,30000000,57982135,4.46
+152,3,Pokémon 3: The Movie,Pokémon,3,TRUE,2000-07-08,2000,Before 2010,1,Released,Japanese,Animated,Nintendo | The Pokémon Company,21,22,Rotten (under 60),A-,3.67,Worldwide,TRUE,68411275,127914580,,,
+153,3,Pokémon 4Ever,Pokémon,4,TRUE,2001-07-07,2001,Before 2010,1,Released,Japanese,Animated,Nintendo | The Pokémon Company,16,25,Rotten (under 60),,,Worldwide,TRUE,28023563,50962692,,,
+154,3,Pokémon Heroes,Pokémon,5,TRUE,2002-07-13,2002,Before 2010,1,Released,Japanese,Animated,Nintendo | The Pokémon Company,17,27,Rotten (under 60),,,Worldwide,TRUE,20867919,37353642,,,
+155,3,Pokémon: Jirachi Wish Maker,Pokémon,6,TRUE,2003-07-19,2003,Before 2010,1,Released,Japanese,Animated,Nintendo | The Pokémon Company,,,No score,,,Japan only,FALSE,38813614,67915790,,,
+156,3,Pokémon: Destiny Deoxys,Pokémon,7,TRUE,2004-07-17,2004,Before 2010,1,Released,Japanese,Animated,Nintendo | The Pokémon Company,,,No score,,,Japan only,FALSE,40499007,69023623,,,
+157,3,Pokémon: Lucario and the Mystery of Mew,Pokémon,8,TRUE,2005-07-16,2005,Before 2010,1,Released,Japanese,Animated,Nintendo | The Pokémon Company,,,No score,,,Japan only,FALSE,39052957,64391761,,,
+158,20,Final Fantasy VII: Advent Children,Final Fantasy,2,TRUE,2005-09-14,2005,Before 2010,1,Released,Japanese,Animated,Square Enix,50,88,Rotten (under 60),,,,FALSE,,,,,
+159,3,Pokémon Ranger and the Temple of the Sea,Pokémon,9,TRUE,2006-07-15,2006,Before 2010,1,Released,Japanese,Animated,Nintendo | The Pokémon Company,,,No score,,,Japan only,FALSE,29231696,46693643,,,
+160,3,Pokémon: The Rise of Darkrai,Pokémon,10,TRUE,2007-07-14,2007,Before 2010,1,Released,Japanese,Animated,Nintendo | The Pokémon Company,,,No score,,,Japan only,FALSE,42628244,66192702,,,
+161,3,Pokémon: Giratina and the Sky Warrior,Pokémon,11,TRUE,2008-07-19,2008,Before 2010,1,Released,Japanese,Animated,Nintendo | The Pokémon Company,,,No score,,,Japan only,FALSE,46425884,69440516,,,
+162,3,Pokémon: Arceus and the Jewel of Life,Pokémon,12,TRUE,2009-07-18,2009,Before 2010,1,Released,Japanese,Animated,Nintendo | The Pokémon Company,,,No score,,,Japan only,FALSE,49849118,74800374,,,
+163,3,Pokémon: Zoroark: Master of Illusions,Pokémon,13,TRUE,2010-07-10,2010,2010–2018,2,Released,Japanese,Animated,Nintendo | The Pokémon Company,,,No score,,,Worldwide,TRUE,71143529,105034433,,,
+164,3,Pokémon the Movie: Black—Victini and Reshiram and White—Victini and Zekrom,Pokémon,14,TRUE,2011-07-16,2011,2010–2018,2,Released,Japanese,Animated,Nintendo | The Pokémon Company,,,No score,,,Japan only,FALSE,54330982,77771090,,,
+165,3,Pokémon the Movie: Kyurem vs. the Sword of Justice,Pokémon,15,TRUE,2012-07-14,2012,2010–2018,2,Released,Japanese,Animated,Nintendo | The Pokémon Company,,,No score,,,Japan only,FALSE,45227893,63425704,,,
+166,3,Pokémon the Movie: Genesect and the Legend Awakened,Pokémon,16,TRUE,2013-07-13,2013,2010–2018,2,Released,Japanese,Animated,Nintendo | The Pokémon Company,,,No score,,,Japan only,FALSE,32480473,44891164,,,
+167,3,Pokémon the Movie: Diancie and the Cocoon of Destruction,Pokémon,17,TRUE,2014-07-19,2014,2010–2018,2,Released,Japanese,Animated,Nintendo | The Pokémon Company,,,No score,,,Japan only,FALSE,27520385,37431154,,,
+168,19,Yo-kai Watch: The Movie,Yo-kai Watch,1,FALSE,2014-12-20,2014,2010–2018,2,Released,Japanese,Animated,Level-5,80,,Fresh (60+),,,Worldwide,TRUE,80268947,109175774,,,
+169,3,Pokémon the Movie: Hoopa and the Clash of Ages,Pokémon,18,TRUE,2015-07-18,2015,2010–2018,2,Released,Japanese,Animated,Nintendo | The Pokémon Company,,,No score,,,Japan only,FALSE,21561499,29290844,,,
+170,19,Yo-kai Watch: Enma Daiō to Itsutsu no Monogatari da Nyan!,Yo-kai Watch,2,TRUE,2015-12-19,2015,2010–2018,2,Released,Japanese,Animated,Level-5,,,No score,,,Worldwide,TRUE,58850969,79947808,,,
+171,20,Kingsglaive: Final Fantasy XV,Final Fantasy,3,TRUE,2016-07-09,2016,2010–2018,2,Released,Japanese,Animated,Square Enix,13,35,Rotten (under 60),,,Worldwide,TRUE,6550000,8786679,,,
+172,3,Pokémon the Movie: Volcanion and the Mechanical Marvel,Pokémon,19,TRUE,2016-07-16,2016,2010–2018,2,Released,Japanese,Animated,Nintendo | The Pokémon Company,,,No score,,,Japan only,FALSE,19787054,26543892,,,
+173,3,Pokémon the Movie: I Choose You!,Pokémon,20,TRUE,2017-07-15,2017,2010–2018,2,Released,Japanese,Animated,Nintendo | The Pokémon Company,33,,Rotten (under 60),,,Worldwide,TRUE,37552407,49324393,,,
+174,23,Fate/stay night: Heaven's Feel I. presage flower,Fate/stay night,2,TRUE,2017-10-14,2017,2010–2018,2,Released,Japanese,Animated,Type-Moon,,,No score,,,Worldwide,TRUE,19027568,24992359,,,
+175,3,Pokémon the Movie: The Power of Us,Pokémon,21,TRUE,2018-07-13,2018,2010–2018,2,Released,Japanese,Animated,Nintendo | The Pokémon Company,71,,Fresh (60+),,,Worldwide,TRUE,23740788,30440640,,,
+176,23,Fate/stay night: Heaven's Feel II. lost butterfly,Fate/stay night,3,TRUE,2019-01-12,2019,2019 onwards,3,Released,Japanese,Animated,Type-Moon,,,No score,,,Worldwide,TRUE,19790000,24922988,,,
+177,3,Pokémon: Mewtwo Strikes Back Evolution,Pokémon,23,TRUE,2019-07-12,2019,2019 onwards,3,Released,Japanese,Animated,Nintendo | The Pokémon Company,,,No score,,,Japan only,FALSE,27334735,34424622,,,
+178,39,NiNoKuni,NiNoKuni,1,FALSE,2019-08-23,2019,2019 onwards,3,Released,Japanese,Animated,Bandai Namco Entertainment,,,No score,,,Worldwide,TRUE,2000000,2518746,,,
+179,23,Fate/stay night: Heaven's Feel III. spring song,Fate/stay night,4,TRUE,2020-03-28,2020,2019 onwards,3,Released,Japanese,Animated,Type-Moon,,,No score,,,Worldwide,TRUE,19252497,23946042,,,
+180,3,Pokémon the Movie: Secrets of the Jungle,Pokémon,24,TRUE,2020-12-25,2020,2019 onwards,3,Released,Japanese,Animated,Nintendo | The Pokémon Company,,,No score,,,Worldwide,TRUE,23600000,29353418,,,
+181,33,Colorful Stage! The Movie: A Miku Who Can't Sing,Colorful Stage! The Movie: A Miku Who Can't Sing,1,FALSE,2025-01-17,2025,2019 onwards,3,Released,Japanese,Animated,Sega,,,No score,,,Worldwide,TRUE,12300000,12300000,,,
+182,1,Super Mario Bros.: The Great Mission to Rescue Princess Peach!,Mario,1,FALSE,1986-07-20,1986,Before 2010,1,Released,Japanese,Animated,Nintendo,,,No score,,,,FALSE,,,,,
+183,107,Running Boy: Star Soldier no Himitsu ,Running Boy: Star Soldier no Himitsu ,1,FALSE,1986-07-20,1986,Before 2010,1,Released,Japanese,Animated,Hudson Soft,,,No score,,,,FALSE,,,,,
+184,68,Dragon Quest: Dai no Daibōken,Dragon Quest,1,FALSE,1991-07-20,1991,Before 2010,1,Released,Japanese,Animated,Enix,,,No score,,,,FALSE,,,,,
+185,68,Dragon Quest: Dai no Daibōken Tachiagare!! Aban no Shito,Dragon Quest,2,TRUE,1992-03-07,1992,Before 2010,1,Released,Japanese,Animated,Enix,,,No score,,,,FALSE,,,,,
+186,68,Dragon Quest: Dai no Daibōken Buchiya bure!! Shinsei Rokudai Shoguo,Dragon Quest,3,TRUE,1992-07-11,1992,Before 2010,1,Released,Japanese,Animated,Enix,,,No score,,,,FALSE,,,,,
+187,76,Fatal Fury: The Motion Picture,Fatal Fury: The Motion Picture,1,FALSE,1994-07-16,1994,Before 2010,1,Released,Japanese,Animated,SNK,,,No score,,,,FALSE,,,,,
+188,108,Sakura Wars: The Movie,Sakura Wars: The Movie,1,FALSE,2001-12-22,2001,Before 2010,1,Released,Japanese,Animated,Sega,,,No score,,,,FALSE,,,,,
+189,48,Air,Air,1,FALSE,2005-02-05,2005,Before 2010,1,Released,Japanese,Animated,Key,,,No score,,,,FALSE,,,,,
+190,49,Animal Crossing,Animal Crossing,1,FALSE,2006-12-16,2006,Before 2010,1,Released,Japanese,Animated,Nintendo,,,No score,,,,FALSE,,,,,
+191,58,Clannad,Clannad,1,FALSE,2007-09-15,2007,Before 2010,1,Released,Japanese,Animated,Key,,,No score,,,,FALSE,,,,,
+192,117,Tales of Vesperia: The First Strike,Tales of Vesperia: The First Strike,1,FALSE,2009-10-03,2009,Before 2010,1,Released,Japanese,Animated,Bandai Namco Games,,,No score,,,,FALSE,,,,,
+193,103,Professor Layton and the Eternal Diva,Professor Layton and the Eternal Diva,1,FALSE,2009-12-19,2009,Before 2010,1,Released,Japanese,Animated,Level-5,,,No score,,,,FALSE,,,,,
+194,23,Fate/stay night: Unlimited Blade Works,Fate/stay night,1,FALSE,2010-01-23,2010,2010–2018,2,Released,Japanese,Animated,Type-Moon,,,No score,,,,FALSE,,,,,
+195,110,Sengoku Basara: The Last Party,Sengoku Basara: The Last Party,1,FALSE,2011-06-04,2011,2010–2018,2,Released,Japanese,Animated,Capcom,,,No score,,,,FALSE,,,,,
+196,38,Tekken: Blood Vengeance,Tekken,2,TRUE,2011-07-26,2011,2010–2018,2,Released,Japanese,Animated,Bandai Namco Games,,,No score,,,,FALSE,,,,,
+197,66,Dragon Age: Dawn of the Seeker,Dragon Age: Dawn of the Seeker,1,FALSE,2012-02-11,2012,2010–2018,2,Released,Japanese,Animated,Electronic Arts,,,No score,,,,FALSE,,,,,
+198,52,Bayonetta: Bloody Fate,Bayonetta: Bloody Fate,1,FALSE,2013-11-23,2013,2010–2018,2,Released,Japanese,Animated,Sega,,,No score,,,,FALSE,,,,,
+199,100,"Persona 3 The Movie: No. 1, Spring of Birth",Persona,1,FALSE,2013-11-23,2013,2010–2018,2,Released,Japanese,Animated,Atlus,,,No score,,,,FALSE,,,,,
+200,118,The Idolmaster Movie: Beyond the Brilliant Future!,The Idolmaster Movie: Beyond the Brilliant Future!,1,FALSE,2014-01-25,2014,2010–2018,2,Released,Japanese,Animated,Namco Bandai Games,,,No score,,,,FALSE,,,,,
+201,102,Pretty Rhythm All-Star Selection: Prism Show☆Best Ten,Pretty Rhythm,1,FALSE,2014-03-08,2014,2010–2018,2,Released,Japanese,Animated,Takara Tomy,,,No score,,,,FALSE,,,,,
+202,100,"Persona 3 The Movie: No. 2, Midsummer Knight's Dream",Persona,2,TRUE,2014-06-07,2014,2010–2018,2,Released,Japanese,Animated,Atlus,,,No score,,,,FALSE,,,,,
+203,47,Aikatsu! The Movie,Aikatsu!,1,FALSE,2014-12-13,2014,2010–2018,2,Released,Japanese,Animated,Bandai Namco Games,,,No score,,,,FALSE,,,,,
+204,102,"PriPara the Movie: Everyone, Assemble! Prism ☆ Tours",Pretty Rhythm,2,TRUE,2015-03-07,2015,2010–2018,2,Released,Japanese,Animated,Takara Tomy,,,No score,,,,FALSE,,,,,
+205,100,"Persona 3 The Movie: No. 3, Falling Down",Persona,3,TRUE,2015-04-04,2015,2010–2018,2,Released,Japanese,Animated,Atlus,,,No score,,,,FALSE,,,,,
+206,79,Gekijōban Meiji Tokyo Renka: Yumihari no Serenade,Gekijōban Meiji Tokyo Renka: Yumihari no Serenade,1,FALSE,2015-07-18,2015,2010–2018,2,Released,Japanese,Animated,Broccoli,,,No score,,,,FALSE,,,,,
+207,47,Aikatsu! Music Award: Minna de Shō o MoraimaSHOW!,Aikatsu!,2,TRUE,2015-08-22,2015,2010–2018,2,Released,Japanese,Animated,Bandai Namco Games,,,No score,,,,FALSE,,,,,
+208,102,"Fly Out, PriPara: Aim for it with Everyone! Idol☆Grand Prix",Pretty Rhythm,3,TRUE,2015-10-24,2015,2010–2018,2,Released,Japanese,Animated,Takara Tomy,,,No score,,,,FALSE,,,,,
+209,102,King of Prism by Pretty Rhythm,Pretty Rhythm,4,TRUE,2016-01-09,2016,2010–2018,2,Released,Japanese,Animated,Takara Tomy,,,No score,,,,FALSE,,,,,
+210,100,"Persona 3 The Movie: No. 4, Winter of Rebirth",Persona,4,TRUE,2016-01-23,2016,2010–2018,2,Released,Japanese,Animated,Atlus,,,No score,,,,FALSE,,,,,
+211,102,PriPara Minna no Akogare Let's Go PriPari,Pretty Rhythm,5,TRUE,2016-03-12,2016,2010–2018,2,Released,Japanese,Animated,Takara Tomy,,,No score,,,,FALSE,,,,,
+212,96,Monster Strike The Movie,Monster Strike,1,FALSE,2016-12-10,2016,2010–2018,2,Released,Japanese,Animated,Mixi,,,No score,,,,FALSE,,,,,
+213,19,Yo-kai Watch: Soratobu Kujira to Double no Sekai no Daibōken da Nyan!,Yo-kai Watch,3,TRUE,2016-12-17,2016,2010–2018,2,Released,Japanese,Animated,Level-5,,,No score,,,,FALSE,,,,,
+214,102,King of Prism: Pride the Hero,Pretty Rhythm,6,TRUE,2017-06-10,2017,2010–2018,2,Released,Japanese,Animated,Takara Tomy,,,No score,,,,FALSE,,,,,
+215,19,Yo-kai Watch Shadowside: Oni-ō no Fukkatsu,Yo-kai Watch,4,TRUE,2017-12-16,2017,2010–2018,2,Released,Japanese,Animated,Level-5,,,No score,,,,FALSE,,,,,
+216,96,Monster Strike The Movie: Sora no Kanata,Monster Strike,2,TRUE,2018-10-05,2018,2010–2018,2,Released,Japanese,Animated,Mixi,,,No score,,,,FALSE,,,,,
+217,19,Yo-kai Watch: Forever Friends,Yo-kai Watch,5,TRUE,2018-12-14,2018,2010–2018,2,Released,Japanese,Animated,Level-5,,,No score,,,,FALSE,,,,,
+218,102,King of Prism: Shiny Seven Stars I: Prologue × Yukinojo × Taiga,Pretty Rhythm,7,TRUE,2019-03-02,2019,2019 onwards,3,Released,Japanese,Animated,Takara Tomy,,,No score,,,,FALSE,,,,,
+219,102,King of Prism: Shiny Seven Stars II: Kakeru × Joji × Minato,Pretty Rhythm,8,TRUE,2019-03-23,2019,2019 onwards,3,Released,Japanese,Animated,Takara Tomy,,,No score,,,,FALSE,,,,,
+220,102,King of Prism: Shiny Seven Stars III: Leo × Yu × Alec,Pretty Rhythm,9,TRUE,2019-04-13,2019,2019 onwards,3,Released,Japanese,Animated,Takara Tomy,,,No score,,,,FALSE,,,,,
+221,102,King of Prism: Shiny Seven Stars IV: Louis × Shin × Unknown,Pretty Rhythm,10,TRUE,2019-05-04,2019,2019 onwards,3,Released,Japanese,Animated,Takara Tomy,,,No score,,,,FALSE,,,,,
+222,68,Dragon Quest: Your Story,Dragon Quest,4,TRUE,2019-08-02,2019,2019 onwards,3,Released,Japanese,Animated,Square Enix,,,No score,,,,FALSE,,,,,
+223,64,Deemo: Memorial Keys,Deemo: Memorial Keys,1,FALSE,2022-02-25,2022,2019 onwards,3,Released,Japanese,Animated,Rayark,,,No score,,,,FALSE,,,,,
+224,93,Legend of the Ancient Sword,Legend of the Ancient Sword,1,FALSE,2018-10-01,2018,2010–2018,2,Released,Mandarin/Cantonese,Live-action,Gamebar ,,,No score,,,,FALSE,,,,,
+225,65,Detention,Detention,1,FALSE,2019-09-20,2019,2019 onwards,3,Released,Mandarin/Cantonese,Live-action,Red Candle Games,,,No score,,,,FALSE,,,,,
+226,70,Dynasty Warriors: Destiny of an Emperor,Dynasty Warriors: Destiny of an Emperor,1,FALSE,2021-04-29,2021,2019 onwards,3,Released,Mandarin/Cantonese,Live-action,Koei Tecmo Games,,,No score,,,,FALSE,,,,,
+227,109,Seer,Seer,1,FALSE,2011-06-28,2011,2010–2018,2,Released,Mandarin/Cantonese,Animated,Shanghai Taomee Network,,,No score,,,,FALSE,,,,,
+228,105,Roco Kingdom: The Dragon Knight,Roco Kingdom,1,FALSE,2011-09-29,2011,2010–2018,2,Released,Mandarin/Cantonese,Animated,Tencent,,,No score,,,,FALSE,,,,,
+229,109,Seer 2,Seer,2,TRUE,2012-06-28,2012,2010–2018,2,Released,Mandarin/Cantonese,Animated,Shanghai Taomee Network,,,No score,,,,FALSE,,,,,
+230,105,Roco Kingdom: The Desire of Dragon,Roco Kingdom,2,TRUE,2013-01-31,2013,2010–2018,2,Released,Mandarin/Cantonese,Animated,Tencent,,,No score,,,,FALSE,,,,,
+231,109,Seer 3: Heroes Alliance,Seer,3,TRUE,2013-07-12,2013,2010–2018,2,Released,Mandarin/Cantonese,Animated,Shanghai Taomee Network,,,No score,,,,FALSE,,,,,
+232,105,Roco Kingdom 3,Roco Kingdom,3,TRUE,2014-07-10,2014,2010–2018,2,Released,Mandarin/Cantonese,Animated,Tencent,,,No score,,,,FALSE,,,,,
+233,109,Seer 4,Seer,4,TRUE,2014-07-10,2014,2010–2018,2,Released,Mandarin/Cantonese,Animated,Shanghai Taomee Network,,,No score,,,,FALSE,,,,,
+234,67,Dragon Nest: Warriors' Dawn,Dragon Nest,1,FALSE,2014-07-31,2014,2010–2018,2,Released,Mandarin/Cantonese,Animated,Nexon,,,No score,,,,FALSE,,,,,
+235,109,Seer 5: Rise of Thunder,Seer,5,TRUE,2015-07-23,2015,2010–2018,2,Released,Mandarin/Cantonese,Animated,Shanghai Taomee Network,,,No score,,,,FALSE,,,,,
+236,105,Roco Kingdom 4,Roco Kingdom,4,TRUE,2015-08-13,2015,2010–2018,2,Released,Mandarin/Cantonese,Animated,Tencent,,,No score,,,,FALSE,,,,,
+237,67,Dragon Nest 2: Throne of Elves,Dragon Nest,2,TRUE,2016-08-19,2016,2010–2018,2,Released,Mandarin/Cantonese,Animated,Nexon,,,No score,,,,FALSE,,,,,
+238,109,Seer 6: Invincible Puni,Seer,6,TRUE,2017-08-18,2017,2010–2018,2,Released,Mandarin/Cantonese,Animated,Shanghai Taomee Network,,,No score,,,,FALSE,,,,,
+239,109,Seer 7: Crazy Intelligence,Seer,7,TRUE,2019-08-02,2019,2019 onwards,3,Released,Mandarin/Cantonese,Animated,Shanghai Taomee Network,,,No score,,,,FALSE,,,,,
+240,129,Untitled Nikki Nuannuan film,Untitled Nikki Nuannuan film,,,,,,,Announced (no date),Mandarin/Cantonese,Animated,PaperGames,,,No score,,,,FALSE,,,,,

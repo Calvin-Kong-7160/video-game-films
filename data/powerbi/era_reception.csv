@@ -1,0 +1,4 @@
+era,n,median,ci_low,ci_high,share_fresh,era_order
+2010–2018,20,35,22,47,0.2,2
+2019 onwards,21,55,43,65,0.42857142857142855,3
+Before 2010,32,17.5,13.5,24,0.0625,1
